@@ -13,6 +13,7 @@ public class Main {
             System.out.println("1.Rock,Paper,Scissors");
             System.out.println("2.Palindrom game");
             System.out.println("3.Number Guessing");
+            // break at number 4
             System.out.println("4.Exit");
 
             if (!scanner.hasNextInt()) {
